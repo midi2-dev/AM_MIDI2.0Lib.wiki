@@ -1,4 +1,4 @@
-# Welcome to the MIDI2_CPP docs!
+# Welcome to the AM_MIDI2.0Lib docs!
 
 ### Documentation
 **General**
